@@ -49,7 +49,7 @@ The next number for each node, after the highest already used. Family numbers 90
 | C1-UW-rzpilot | UW | Cycle 1 resazurin pilot (MOCK) | complete | 2027-10-21 | 2027-10-21 | UW-OP04 |
 | C1-UW-rzqctest | UW | MOCK: test of the upload instructions and QC (resazurin at 20 and 36 C) | complete | 2026-12-03 | 2026-12-03 | SR |
 | C1-UW-rztemptest | UW | TEST: resazurin at six temperatures (21-45 C) on seed oysters | complete | 2025-06-01 | 2025-08-20 | UW-OP01 |
-| C1-UW-rztemptest-01 | UW | protocol test | complete | 2026-12-10 | 2026-12-10 | ERL |
+| C1-UW-rztemptesterl | UW | protocol test | complete | 2026-12-10 | 2026-12-10 | ERL |
 | C1-VIMS-rzpilot | VIMS | Cycle 1 resazurin pilot (MOCK) | complete | 2027-10-20 | 2027-10-20 | VIMS-OP04 |
 | C1-VIMS-tumbledemo | VIMS | USDA team demo: tumbled vs not tumbled oysters at 36 and ~24 C (12-well plates) | complete | 2026-11-12 | 2026-11-12 | VIMS-OP01 |
 
